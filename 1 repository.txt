@@ -1,0 +1,11 @@
+1 repository-- git init
+2 stage enviroment-- git add filename,git add --all,git add .
+3 commit--- git commit-m "message"(it should contain what changes you made)
+4 push --- git push origin branch_name
+5 pull --- git pul origin branch_name
+6 clone ---- git clone repo_url
+foik/fork 
+ 
+ git system configuration
+ 1 set user name  ---- git config -- global user.name "your github user name" 
+ 2 set user email: git config --global user.email "your github user email"

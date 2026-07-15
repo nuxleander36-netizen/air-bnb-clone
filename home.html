@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Home</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='home.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="airbnb.svg" alt="">
+        </div>
+  
+        <nav class="nav-tabs">
+            <a href="#" class="nav-tab active">
+                <span class="tab-icon">🏠</span> Homes
+            </a>
+            <a href="#" class="nav-tab">
+                <span class="tab-badge">NEW</span>
+                <span class="tab-icon">🎈</span> Experiences
+            </a>
+            <a href="#" class="nav-tab">
+                <span class="tab-badge">NEW</span>
+                <span class="tab-icon">🔔</span> Services
+            </a>
+        </nav>
+  
+        <div class="nav-right">
+            <a href="#" class="become-host">Become a host</a>
+            <button class="icon-btn">🌐</button>
+            <details class="nav-menu">
+                <summary class="icon-btn menu-btn" aria-label="Menu">☰</summary>
+                <div class="nav-menu-dropdown">
+                    <a href="home.html">Home</a>
+                    <a href="help.html">Help</a>
+                    <a href="login.html">Log in</a>
+                </div>
+            </details>
+        </div>
+    </header>
+
+    <div class="search-section">
+        <div class="search-bar">
+            <div class="search-field">
+            <label>Where</label>
+            <input type="text" placeholder="Search destinations">
+        </div>
+        <div class="divider"></div>
+        <div class="search-field">
+            <label>When</label>
+            <input type="text" placeholder="Add dates">
+        </div>
+        <div class="divider"></div>
+        <div class="search-field">
+            <label>Who</label>
+            <input type="text" placeholder="Add guests">
+        </div>
+        <button class="search-btn">
+            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                <path d="M10.5 2a8.5 8.5 0 1 0 5.262 15.176l3.774 3.774a1 1 0 0 0 1.414-1.414l-3.774-3.774A8.5 8.5 0 0 0 10.5 2zm-6.5 8.5a6.5 6.5 0 1 1 13 0 6.5 6.5 0 0 1-13 0z"/>
+            </svg>
+        </button>
+        </div>
+    </div>
+
+    <section class="listings-section">
+        <div class="listings-header">
+            <h2>Popular homes in Cape Town <span>→</span></h2>
+            <button class="scroll-btn">›</button>
+        </div>
+    <div class="listings-grid">
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_108_910e0596-30d3-4a30-bd99-bbfa1edf7fa7.jpg" alt="Villa">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Villa in Clifton</p>
+        <p class="listing-meta">$1,012 for 2 nights · ★ 4.9</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_112_ee66d144-9d8e-47f1-8d89-04278fabf09e.jpg" alt="Room">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Room in Sea Point</p>
+        <p class="listing-meta">$61 for 2 nights · ★ 4.85</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_123_a3bdf704-cc5e-4794-bc2a-f460193c668b.jpg" alt="Home">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Home in Sea Point</p>
+        <p class="listing-meta">$579 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_130_93e21414-6aa3-40b1-a421-fd3e7011be12.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Clifton</p>
+        <p class="listing-meta">$566 for 2 nights · ★ 4.98</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_137_c0e57bfd-f7b5-4c36-b7ee-93f12323a4d7.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Sea Point</p>
+        <p class="listing-meta">$114 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_142_32f4cb14-2f97-4d25-8ccb-202e2ef3ce82.jpg" alt="Guest suite">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Guest suite in Sea Point</p>
+        <p class="listing-meta">$508 for 2 nights · ★ 4.98</p>
+      </div>
+  
+    </div>
+  </section>
+
+  <section class="listings-section">
+    <div class="listings-header">
+      <h2>Earn Airbnb credit at featured hotels <span>→</span></h2>
+      <button class="scroll-btn">›</button>
+    </div>
+    <div class="listings-grid">
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_119_d05591f0-94ab-4a84-8966-c3203a25de39.jpg" alt="Villa">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Sir Devonshire Square Hotel, part of Sircle Collec
+        </p>
+        <p class="listing-meta">$511 for 2 nights · ★ 4.93</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_120_1e42da49-e219-4317-b44c-4e8fd29699c1.jpg" alt="Room">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Rockwell East</p>
+        <p class="listing-meta">$527 for 2 nights · ★ 4.81</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_121_ac437735-3ff5-489f-affc-7697051ae801.jpg" alt="Home">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Home in Sea Point</p>
+        <p class="listing-meta">$538 for 2 nights · ★ 4.77</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_122_66e6dbdb-56f5-4104-ad38-604ab13fe6ae.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Mercure London Hyde Park</p>
+        <p class="listing-meta">$572 for 2 nights · ★ 4.9</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_124_7f59b785-32ad-4c84-b857-58773b527bd2.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Sea Point</p>
+        <p class="listing-meta">$114 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_127_7956a8ca-82c5-4497-bbdd-82a20f81a5e1.jpg" alt="Guest suite">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Point A Hotel London Shoreditch</p>
+        <p class="listing-meta">$391 for 2 nights · ★ 4.65</p>
+      </div>
+  
+    </div>
+  </section>
+
+  <section class="listings-section">
+    <div class="listings-header">
+      <h2>Stay in London <span>→</span></h2>
+      <button class="scroll-btn">›</button>
+    </div>
+    <div class="listings-grid">
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_114_fbb7cd19-a8d9-43df-a6db-5ac7dddfa769.jpg" alt="Villa">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Room in London</p>
+        <p class="listing-meta">$171 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_115_63f5692d-f2c9-4031-8bf0-1526d34b3935.jpg" alt="Room">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Room in Greenwich</p>
+        <p class="listing-meta">$144 for 2 nights · ★ 4.98</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_132_9933e7af-e8be-4005-bfd1-a787c65afd72.jpg" alt="Home">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Place to stay in London</p>
+        <p class="listing-meta">$168 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_133_112f7ff6-481f-4aed-b8ec-daad602fc85e.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Room in London</p>
+        <p class="listing-meta">$225 for 2 nights · ★ 4.94</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_134_e50d10be-4981-4b57-b973-984f31ffefe6.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Room in London</p>
+        <p class="listing-meta">$249 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_135_4c09b3cb-d335-4d60-abfe-283000c96ef0.jpg" alt="Guest suite">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Room in London</p>
+        <p class="listing-meta">$338 for 2 nights · ★ 4.98</p>
+      </div>
+  
+    </div>
+  </section>
+
+  <section class="listings-section">
+    <div class="listings-header">
+      <h2>Homes in Cotonou <span>→</span></h2>
+      <button class="scroll-btn">›</button>
+    </div>
+    <div class="listings-grid">
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_109_f72aba7d-572f-4682-9b29-cb8db1effa14.jpg" alt="Villa">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Cotonou</p>
+        <p class="listing-meta">$87 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_116_cdc1a346-a7d1-465e-b3b4-18b5d4c303c4.jpg" alt="Room">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Cotonou</p>
+        <p class="listing-meta">$101 for 2 nights · ★ 4.86</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_125_0b458a7a-9591-4f75-a5cb-132021e9a9b1.jpg" alt="Home">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Cotonou</p>
+        <p class="listing-meta">$68 for 2 nights · ★ 4.89</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_140_45906c66-8c8b-4325-a103-69b0e831e4f8.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Cotonou</p>
+        <p class="listing-meta">$160 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_141_f03da834-1ac3-4040-9734-d939d0c03062.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Cotonou</p>
+        <p class="listing-meta">$197 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_143_02a7c100-7eb8-4f06-a064-e60419882141.jpg" alt="Guest suite">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Room in Cotonou</p>
+        <p class="listing-meta">$64 for 2 nights · ★ 5.0</p>
+      </div>
+  
+    </div>
+  </section>
+
+  <section class="listings-section">
+    <div class="listings-header">
+      <h2>Places to Stay in Abuja <span>→</span></h2>
+      <button class="scroll-btn">›</button>
+    </div>
+    <div class="listings-grid">
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_104_a7a39fc1-5fb1-4ecb-9f24-2e51e21c52e5.jpg" alt="Villa">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Guesthouse in Abuja</p>
+        <p class="listing-meta">$58 for 2 nights · ★ 4.93</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_106_f8e767ba-f8ca-4ae6-acb5-ce316d98cdde.jpg" alt="Room">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Abuja</p>
+        <p class="listing-meta">$297 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_107_dfc76e2a-912c-4e44-b1f7-c35bd6d0ff7c.jpg" alt="Home">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Abuja Municipal</p>
+        <p class="listing-meta">$110 for 2 nights · ★ 4.97</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_111_c629c255-d292-4466-ad07-bd8f6c7efde1.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Kadobunkuro</p>
+        <p class="listing-meta">$146 for 2 nights · ★ 5.0</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_113_35d73ae6-942f-4a99-95f7-43504eb176e8.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Abuja</p>
+        <p class="listing-meta">$266 for 2 nights · ★ 4.94</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_117_47013344-6e5d-40ec-a4d4-08dd9f3088ab.jpg" alt="Guest suite">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Apartment in Abuja</p>
+        <p class="listing-meta">$80 for 2 nights · ★ 4.79</p>
+      </div>
+  
+    </div>
+  </section>
+
+  <section class="listings-section">
+    <div class="listings-header">
+      <h2>Check out homes in Toronto <span>→</span></h2>
+      <button class="scroll-btn">›</button>
+    </div>
+    <div class="listings-grid">
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_5_910e0596-30d3-4a30-bd99-bbfa1edf7fa7.jpg" alt="Villa">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Room in Toronto</p>
+        <p class="listing-meta">$151 for 2 nights · ★ 4.82</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_24_7956a8ca-82c5-4497-bbdd-82a20f81a5e1.jpg" alt="Room">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Room in Toronto</p>
+        <p class="listing-meta">$84 for 2 nights · ★ 4.75</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_110_e300bc63-7a51-47a5-8ffb-993dd6bcb54e.jpg" alt="Home">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Room in Toronto</p>
+        <p class="listing-meta">$180 for 2 nights · ★ 4.91</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_136_d059307f-4615-4fbe-8221-b87e4b7c4e02.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Place to stay in Toronto</p>
+        <p class="listing-meta">$101 for 2 nights · ★ 4.95</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_138_973bca0d-1a90-47f4-adaf-76fd8abfabd0.jpg" alt="Apartment">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Place to stay in Toronto</p>
+        <p class="listing-meta">$211 for 2 nights · ★ 4.96</p>
+      </div>
+  
+      <div class="listing-card">
+        <div class="card-img-wrap">
+          <img src="images/imgi_139_afbfc12d-558a-426f-b31c-fb6417578c1e.jpg" alt="Guest suite">
+          <span class="badge">Guest favorite</span>
+          <button class="wishlist-btn">♡</button>
+        </div>
+        <p class="listing-title">Place to stay in Toronto</p>
+        <p class="listing-meta">$508 for 2 nights · ★ 4.98</p>
+      </div>
+  
+    </div>
+  </section>
+
+  <section class="getaways">
+    <h2>Inspiration for future getaways</h2>
+  
+    <div class="getaways-tabs">
+      <button class="getaways-tab active">Popular</button>
+      <button class="getaways-tab">Arts & culture</button>
+      <button class="getaways-tab">Beach</button>
+      <button class="getaways-tab">Mountains</button>
+      <button class="getaways-tab">Outdoors</button>
+      <button class="getaways-tab">Things to do</button>
+      <button class="getaways-tab">Travel tips & inspiration</button>
+      <button class="getaways-tab">Airbnb-friendly apartments</button>
+    </div>
+  
+    <div class="getaways-grid">
+      <a href="#" class="getaway-item"><strong>Dallas</strong><span>Monthly Rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Cleveland</strong><span>Monthly Rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Philadelphia</strong><span>Vacation rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Orange Beach</strong><span>House rentals</span></a>
+      <a href="#" class="getaway-item"><strong>West Palm Beach</strong><span>Monthly Rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Tokyo</strong><span>Villa rentals</span></a>
+  
+      <a href="#" class="getaway-item"><strong>Galveston</strong><span>Cabin rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Maui</strong><span>Monthly Rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Amsterdam</strong><span>Cabin rentals</span></a>
+      <a href="#" class="getaway-item"><strong>London</strong><span>Cabin rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Charlotte</strong><span>Villa rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Portland</strong><span>Vacation rentals</span></a>
+  
+      <a href="#" class="getaway-item"><strong>Minneapolis</strong><span>Apartment rentals</span></a>
+      <a href="#" class="getaway-item"><strong>San Juan</strong><span>Condo rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Raleigh</strong><span>Condo rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Santo Domingo</strong><span>Apartment rentals</span></a>
+      <a href="#" class="getaway-item"><strong>Barcelona</strong><span>House rentals</span></a>
+      <a href="#" class="getaway-item show-more"><strong>Show more ∨</strong></a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="help.html">Help Center</a>
+        <a href="#">Get help with a safety issue</a>
+        <a href="#">AirCover</a>
+        <a href="#">Travel insurance</a>
+        <a href="#">Anti-discrimination</a>
+        <a href="#">Disability support</a>
+        <a href="#">Cancellation options</a>
+        <a href="#">Report neighborhood concern</a>
+      </div>
+      <div class="footer-col">
+        <h4>Hosting</h4>
+        <a href="#">Airbnb your home</a>
+        <a href="#">Airbnb your experience</a>
+        <a href="#">Airbnb your service</a>
+        <a href="#">AirCover for Hosts</a>
+        <a href="#">Hosting resources</a>
+        <a href="#">Community forum</a>
+      </div>
+      <div class="footer-col">
+        <h4>Airbnb</h4>
+        <a href="#">2025 Summer Release</a>
+        <a href="#">Newsroom</a>
+        <a href="#">Careers</a>
+        <a href="#">Investors</a>
+        <a href="#">Gift cards</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Airbnb, Inc. · <a href="#">Privacy</a> · <a href="#">Terms</a></span>
+      <span>English (US) · $ USD</span>
+    </div>
+  </footer>
+</body>
+</html>
